@@ -1,0 +1,5 @@
+.venv/
+.streamlit/secrets.toml
+.user_uploads/
+__pycache__/
+*.pyc
