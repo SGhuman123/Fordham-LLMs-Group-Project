@@ -20,7 +20,7 @@ for key_name in ["OPENAI_API_KEY", "ANTHROPIC_API_KEY", "GOOGLE_API_KEY", "FRED_
     if key_name in st.secrets and st.secrets[key_name]:
         os.environ[key_name] = st.secrets[key_name]
 
-data_root = Path("Supermarket Datas")
+data_root = Path("data")
 ticker_options = sorted([d.name for d in data_root.iterdir() if d.is_dir()])
 
 provider_to_models = {
@@ -406,7 +406,7 @@ with st.sidebar:
         "provider": "anthropic",
         "model": "claude-sonnet-4-20250514",
         "selected_tickers": ["WMT", "KR", "ACI", "COST", "TGT"],
-        "doc_types": ["Earnings Call", "Quarterly Report", "Annual Filling"],
+        "doc_types": ["Earnings Call", "Quarterly Report", "Annual Filing"],
         "top_k": 20,
         "max_files_per_doc_type": 8,
         "time_horizon_months": 36,
@@ -428,7 +428,7 @@ with st.sidebar:
     selected_tickers = st.multiselect("Tickers", options=ticker_options, key="selected_tickers")
     doc_types = st.multiselect(
         "Document types",
-        options=["Annual Filling", "Earnings Call", "Quarterly Report"],
+        options=["Annual Filing", "Earnings Call", "Quarterly Report"],
         key="doc_types",
     )
     top_k = st.slider("Top chunks", min_value=3, max_value=20, key="top_k")

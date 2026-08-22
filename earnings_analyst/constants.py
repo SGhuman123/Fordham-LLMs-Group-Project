@@ -1,6 +1,6 @@
 from pathlib import Path
 
-DATA_ROOT = Path("Supermarket Datas")
+DATA_ROOT = Path("data")
 KEY_PERSONNEL_PATH = Path(__file__).with_name("key_personnel.json")
 
 ANALYST_SYSTEM_PROMPT = """

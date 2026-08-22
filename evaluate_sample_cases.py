@@ -29,7 +29,7 @@ def keyword_coverage(answer: str, expected_keywords: list[str]) -> float:
 
 
 def run() -> None:
-    corpus = SupermarketCorpus(data_root=Path("Supermarket Datas"))
+    corpus = SupermarketCorpus(data_root=Path("data"))
     corpus.build(
         tickers=["ACI", "COST", "KR", "TGT", "WMT"],
         doc_types=["Earnings Call", "Quarterly Report"],

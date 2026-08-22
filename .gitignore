@@ -1,0 +1,9 @@
+.DS_Store
+__MACOSX/
+.venv/
+.streamlit/secrets.toml
+.user_uploads/
+__pycache__/
+*.pyc
+.index_cache/
+*.pkl
